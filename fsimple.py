@@ -1,0 +1,1 @@
+print("Agile methodology focuses on iterative development and customer collaboration.")
